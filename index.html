@@ -84,6 +84,17 @@ h1,h2,h3{line-height:1.1;letter-spacing:-.025em;margin:0}
   background:#0d0d0f;box-shadow:0 0 0 2px #2b2b30 inset,0 30px 60px -20px rgba(0,0,0,.55),0 10px 25px rgba(0,0,0,.25)}
 .phone img,.phone video{width:100%;height:100%;object-fit:cover;border-radius:38px;background:#000}
 .phone.sm{width:min(270px,66vw)}
+.feature .shot .phone{width:min(270px,66vw)}
+.shot.duo,.shot.trio{gap:14px;align-items:flex-start}
+.shot.duo .phone{width:min(215px,40vw);padding:8px;border-radius:38px}
+.shot.duo .phone img{border-radius:30px}
+.shot.duo .phone + .phone{margin-top:56px}
+.shot.trio .phone{width:min(168px,28vw);padding:6px;border-radius:30px}
+.shot.trio .phone img{border-radius:24px}
+.shot.trio .phone:nth-child(2){margin-top:44px}
+.feature:has(.trio){grid-template-columns:1.25fr .75fr}
+.feature:nth-of-type(even):has(.trio){grid-template-columns:.75fr 1.25fr}
+@media (max-width:860px){.feature:has(.trio),.feature:nth-of-type(even):has(.trio){grid-template-columns:1fr}}
 
 /* sections */
 section{padding:96px 0}
@@ -271,7 +282,7 @@ footer p{margin:12px 0 0;max-width:46em}
   <div class="wrap">
 
     <div class="feature reveal">
-      <div class="shot"><div class="phone sm"><img src="img/leaflets.webp" alt="Leaflets screen listing this week's retailer leaflets" loading="lazy" width="600" height="1304"></div></div>
+      <div class="shot duo"><div class="phone"><img src="img/leaflets.webp" alt="Leaflets screen listing this week's retailer leaflets" loading="lazy" width="600" height="1304"></div><div class="phone"><img src="img/viewer.webp" alt="A leaflet page open in the viewer" loading="lazy" width="600" height="1304"></div></div>
       <div>
         <span class="kicker">Leaflets</span>
         <h3>Every catalogue, one place</h3>
@@ -281,33 +292,27 @@ footer p{margin:12px 0 0;max-width:46em}
     </div>
 
     <div class="feature reveal">
-      <div class="shot"><div class="phone sm"><img src="img/deals.webp" alt="Hot Deals screen with the best deal and its savings" loading="lazy" width="600" height="1304"></div></div>
+      <div class="shot trio"><div class="phone"><img src="img/deals.webp" alt="Hot Deals screen with the best deal and its savings" loading="lazy" width="600" height="1304"></div><div class="phone"><img src="img/search.webp" alt="Deal search results for milk" loading="lazy" width="600" height="1304"></div><div class="phone"><img src="img/filters.webp" alt="Deal filters by retailer and store" loading="lazy" width="600" height="1304"></div><div class="pop" aria-hidden="true"><b>🔎</b><div>"milk"<small>143 deals across every store</small></div></div></div>
       <div>
-        <span class="kicker">Deals</span>
-        <h3>Deals worth the trip</h3>
-        <p>Thousands of promotions, with the best savings up front. Search for exactly what you need and see whether it's genuinely cheaper than usual.</p>
-        <ul><li>Best deal of the day, highlighted</li><li>Sort and filter by store and category</li><li>Add to your list in one tap</li></ul>
+        <span class="kicker">Deals &amp; search</span>
+        <h3>Deals worth the trip, from every store</h3>
+        <p>Thousands of promotions with the best savings up front. Type what you need and see every matching special, from every retailer, in one list.</p>
+        <ul><li>Best deal of the day, highlighted</li><li>Filter by store, category and discount</li><li>Add to your list in one tap</li></ul>
       </div>
     </div>
 
     <div class="feature reveal">
-      <div class="shot"><div class="phone sm"><img src="img/grocery.webp" alt="Grocery list grouped by category with prices and savings" loading="lazy" width="600" height="1304"></div></div>
+      <div class="shot duo"><div class="phone"><img src="img/grocery.webp" alt="Grocery list grouped by category with prices and savings" loading="lazy" width="600" height="1304"></div><div class="phone"><img src="img/shopping-mode.webp" alt="Shopping mode checklist" loading="lazy" width="600" height="1304"></div><div class="pop" aria-hidden="true"><div>In trolley<small>2 of 6 items</small></div><span class="bar"><i></i></span></div></div>
       <div>
-        <span class="kicker">Grocery list</span>
-        <h3>A grocery list that prices itself</h3>
-        <p>Add what you need. Shopwise matches your items against live specials and shows you which store is cheapest for your list and what you'd save by splitting it.</p>
-        <ul><li>Shopping mode: a full-screen checklist that keeps the screen on in store</li><li>Past lists and a savings dashboard show what you've saved</li></ul>
+        <span class="kicker">Grocery list &amp; shopping mode</span>
+        <h3>A list that prices itself, then walks the aisles with you</h3>
+        <p>Add what you need and Shopwise matches it to live specials and shows which store is cheapest for your list. In store, shopping mode is a full-screen checklist with a screen that stays on.</p>
+        <ul><li>Items move to "In trolley" as you tick them</li><li>Past lists and a savings dashboard show what you've saved</li></ul>
       </div>
     </div>
 
     <div class="feature reveal">
-      <div class="shot">
-        <div class="phone sm"><img src="img/liked.webp" alt="Liked deals screen" loading="lazy" width="600" height="1304"></div>
-        <div class="notif" aria-hidden="true">
-          <img src="img/icon.png" alt="">
-          <div class="t"><span>Shopwise <em style="font-style:normal">now</em></span><strong>Ritebrand Large Eggs 30 Pack is at its lowest price</strong>R69.99 at Shoprite (was R82.99)</div>
-        </div>
-      </div>
+      <div class="shot "><div class="phone"><img src="img/liked.webp" alt="Liked deals screen" loading="lazy" width="600" height="1304"></div><div class="notif" aria-hidden="true"><img src="img/icon.png" alt=""><div class="t"><span>Shopwise <em style="font-style:normal">now</em></span><strong>Ritebrand Large Eggs 30 Pack is at its lowest price</strong>R69.99 at Shoprite (was R82.99)</div></div></div>
       <div>
         <span class="kicker">Price-drop alerts</span>
         <h3>Know when the price drops</h3>
@@ -317,33 +322,7 @@ footer p{margin:12px 0 0;max-width:46em}
     </div>
 
     <div class="feature reveal">
-      <div class="shot"><div class="phone sm"><img src="img/loyalty-cards.webp" alt="Loyalty cards screen with three saved cards" loading="lazy" width="600" height="1304"></div></div>
-      <div>
-        <span class="kicker">Loyalty cards</span>
-        <h3>Every loyalty card, one tap</h3>
-        <p>Scan each card once and it lives in Shopwise. Barcode up at the till: no plastic, no hunting through a wallet.</p>
-        <ul><li>Home screen widgets put the day's best deals and your list one glance away</li></ul>
-      </div>
-    </div>
-
-    <div class="feature reveal">
-      <div class="shot">
-        <div class="phone sm"><img src="img/search.webp" alt="Deal search results for milk" loading="lazy" width="600" height="1304"></div>
-        <div class="pop" aria-hidden="true"><b>🔎</b><div>"milk"<small>143 deals across every store</small></div></div>
-      </div>
-      <div>
-        <span class="kicker">Search</span>
-        <h3>Search every store at once</h3>
-        <p>Type what you need and see every matching special, from every retailer, in one list.</p>
-        <ul><li>Filter by store, category and discount</li><li>Sort by newest or biggest saving</li><li>Find a product inside the leaflets and jump to its page</li></ul>
-      </div>
-    </div>
-
-    <div class="feature reveal">
-      <div class="shot">
-        <div class="phone sm"><img src="img/map.webp" alt="Map of stores near you with a search radius" loading="lazy" width="600" height="1304"></div>
-        <div class="pop" aria-hidden="true"><b>📍</b><div>Nearest store 270 m<small>Tap for directions</small></div></div>
-      </div>
+      <div class="shot "><div class="phone"><img src="img/map.webp" alt="Map of stores near you with a search radius" loading="lazy" width="600" height="1304"></div><div class="pop" aria-hidden="true"><b>📍</b><div>Nearest store 270 m<small>Tap for directions</small></div></div></div>
       <div>
         <span class="kicker">Store map</span>
         <h3>Find the nearest store with the deal</h3>
@@ -353,27 +332,12 @@ footer p{margin:12px 0 0;max-width:46em}
     </div>
 
     <div class="feature reveal">
-      <div class="shot">
-        <div class="phone sm"><img src="img/shopping-mode.webp" alt="Shopping mode checklist" loading="lazy" width="600" height="1304"></div>
-        <div class="pop" aria-hidden="true"><div>In trolley<small>2 of 6 items</small></div><span class="bar"><i></i></span></div>
-      </div>
+      <div class="shot trio"><div class="phone"><img src="img/loyalty-cards.webp" alt="Loyalty cards screen with three saved cards" loading="lazy" width="600" height="1304"></div><div class="phone"><img src="img/card-detail.webp" alt="A loyalty card with its barcode" loading="lazy" width="600" height="1304"></div><div class="phone"><img src="img/wallet-pass.webp" alt="Customise an Apple Wallet pass for a loyalty card" loading="lazy" width="600" height="1304"></div><div class="pop hi" aria-hidden="true"><b>✓</b><div>Added to Apple Wallet<small>Double-click to show at the till</small></div></div></div>
       <div>
-        <span class="kicker">Shopping mode</span>
-        <h3>Tick it off as you walk the aisles</h3>
-        <p>A full-screen checklist built for the store: big tap targets, a screen that stays on, and a running count of what's left.</p>
-        <ul><li>Items move to "In trolley" as you tick them</li><li>Save the finished list and see it under past lists</li></ul>
-      </div>
-    </div>
-
-    <div class="feature reveal">
-      <div class="shot">
-        <div class="phone sm"><img src="img/wallet-pass.webp" alt="Customise an Apple Wallet pass for a loyalty card" loading="lazy" width="600" height="1304"></div>
-        <div class="pop hi" aria-hidden="true"><b>✓</b><div>Added to Apple Wallet<small>Double-click to show at the till</small></div></div>
-      </div>
-      <div>
-        <span class="kicker">Apple Wallet</span>
-        <h3>Your cards in Apple Wallet</h3>
-        <p>Turn any loyalty card into a Wallet pass and pick its colour, pattern and text, so it's there even when the app is closed.</p>
+        <span class="kicker">Loyalty cards &amp; Apple Wallet</span>
+        <h3>Every loyalty card, one tap</h3>
+        <p>Scan each card once and it lives in Shopwise. Barcode up at the till: no plastic, no hunting through a wallet. Turn any card into an Apple Wallet pass in your own colours.</p>
+        <ul><li>Home screen widgets put the day's best deals, your list and a card one glance away</li></ul>
       </div>
     </div>
 
