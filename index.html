@@ -5,7 +5,7 @@
 <title>Shopwise: Grocery Deals SA — every leaflet special in one app</title>
 <meta name="description" content="Shopwise puts every South African grocery leaflet in one app, prices your shopping list against this week's specials, and tells you when the things you buy drop in price.">
 <meta name="apple-itunes-app" content="app-id=6819213320">
-<meta name="theme-color" content="#0B4D2C">
+<meta name="theme-color" content="#0a36c2">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Shopwise: Grocery Deals SA">
 <meta property="og:description" content="Every SA grocery leaflet in one app. Leaflet specials, a grocery list that prices itself, and price-drop alerts.">
@@ -27,11 +27,11 @@
 
 <style>
 :root{
-  --g900:#06331d; --g800:#0B4D2C; --g700:#14703E; --g500:#1D9954; --y:#FDDD59;
-  --bg:#ffffff; --bg2:#f3f7f4; --text:#10231a; --muted:#4d5f55; --line:#dce6df; --card:#ffffff;
+  --g900:#041a5e; --g800:#0a36c2; --g700:#0a5fe6; --g500:#0a84ff; --y:#8fd6ff;
+  --bg:#ffffff; --bg2:#f2f6fd; --text:#0f1a33; --muted:#4d5a73; --line:#dbe4f3; --card:#ffffff;
 }
 @media (prefers-color-scheme:dark){
-  :root{ --bg:#0b1310; --bg2:#101c17; --text:#eef5f0; --muted:#9db2a6; --line:#1f3029; --card:#13211b; }
+  :root{ --bg:#0a0f1a; --bg2:#0f1727; --text:#eef3fb; --muted:#9dabc4; --line:#1f2c47; --card:#131d31; }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -56,13 +56,13 @@ h1,h2,h3{line-height:1.1;letter-spacing:-.025em;margin:0}
 
 /* hero */
 .hero{position:relative;overflow:hidden;color:#fff;
-  background:radial-gradient(900px 500px at 85% 10%,rgba(253,221,89,.16),transparent 60%),
-             radial-gradient(700px 600px at 0% 100%,rgba(29,153,84,.55),transparent 60%),
+  background:radial-gradient(900px 500px at 85% 10%,rgba(143,214,255,.16),transparent 60%),
+             radial-gradient(700px 600px at 0% 100%,rgba(10,132,255,.55),transparent 60%),
              linear-gradient(160deg,var(--g800),var(--g700) 60%,var(--g800))}
 .hero .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;padding-top:120px;padding-bottom:72px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;letter-spacing:.02em;
   padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18)}
-.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--y);box-shadow:0 0 0 4px rgba(253,221,89,.25)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--y);box-shadow:0 0 0 4px rgba(143,214,255,.25)}
 .hero h1{font-size:clamp(38px,5.2vw,60px);font-weight:800;margin:22px 0 18px;text-wrap:balance}
 .hero h1 s{text-decoration-thickness:5px;text-decoration-color:var(--y);opacity:.75}
 .hero p.lead{font-size:clamp(17px,1.8vw,20px);color:rgba(255,255,255,.86);max-width:34em;margin:0 0 30px}
@@ -73,7 +73,7 @@ h1,h2,h3{line-height:1.1;letter-spacing:-.025em;margin:0}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;padding:0;list-style:none}
 .chips li{font-size:14px;padding:7px 13px;border-radius:10px;background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.12)}
 .hero-phone{justify-self:center;position:relative}
-.hero-phone::before{content:"";position:absolute;inset:8% -20% 0;background:radial-gradient(closest-side,rgba(253,221,89,.35),transparent);filter:blur(20px);z-index:0}
+.hero-phone::before{content:"";position:absolute;inset:8% -20% 0;background:radial-gradient(closest-side,rgba(143,214,255,.35),transparent);filter:blur(20px);z-index:0}
 @media (max-width:860px){
   .hero .wrap{grid-template-columns:1fr;text-align:left;padding-top:104px}
   .hero-phone{margin-top:8px}
@@ -92,17 +92,28 @@ section{padding:96px 0}
 .sec-head h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;margin:10px 0 14px}
 .sec-head p{color:var(--muted);margin:0;font-size:18px}
 
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px}
-.step b{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--g800);color:var(--y);font-size:18px;margin-bottom:16px}
-.step h3{font-size:20px;margin-bottom:6px}
-.step p{margin:0;color:var(--muted);font-size:16px}
+.how{padding:56px 0 40px}
+.how .sec-head{margin-bottom:28px}
+.how .sec-head h2{font-size:clamp(26px,3.2vw,36px)}
+.how .sec-head p{font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.step .peek{grid-column:1/-1}
+.step p{grid-column:1/-1}
+.step b{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--g800);color:var(--y);font-size:15px}
+.step h3{font-size:18px}
+.step p{margin:8px 0 0;color:var(--muted);font-size:15px}
+.step .peek{height:210px;margin:-20px -20px 16px;padding-top:18px;overflow:hidden;display:flex;justify-content:center;
+  border-radius:22px 22px 0 0;background:linear-gradient(160deg,var(--g800),var(--g700));
+  -webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+.step .peek .phone{width:170px;padding:7px;border-radius:32px;flex:none;align-self:flex-start}
+.step .peek .phone img{border-radius:26px}
 @media (max-width:760px){.steps{grid-template-columns:1fr}}
 
 .feature{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:56px 0}
 .feature + .feature{border-top:1px solid var(--line)}
 .feature .shot{display:flex;justify-content:center;position:relative;padding:28px 0;border-radius:32px;
-  background:radial-gradient(closest-side,rgba(29,153,84,.18),transparent)}
+  background:radial-gradient(closest-side,rgba(10,132,255,.18),transparent)}
 .feature:nth-of-type(even) .shot{order:2}
 .feature h3{font-size:clamp(28px,3.4vw,38px);font-weight:800;margin:8px 0 16px}
 .feature p{color:var(--muted);margin:0 0 14px}
@@ -124,7 +135,43 @@ section{padding:96px 0}
 .notif .t{font-size:13px;line-height:1.35}
 .notif .t span{display:flex;justify-content:space-between;color:#6b6b70;font-size:12px;text-transform:uppercase;letter-spacing:.02em}
 .notif .t strong{display:block;margin:2px 0}
+/* small floating callouts on feature shots */
+.pop{position:absolute;z-index:2;left:50%;bottom:16%;transform:translateX(-50%);white-space:nowrap;
+  display:flex;align-items:center;gap:10px;padding:11px 16px;border-radius:16px;color:#111;font-size:14px;font-weight:650;
+  background:rgba(250,250,252,.88);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);
+  box-shadow:0 18px 40px -12px rgba(0,0,0,.45);animation:rise 6s ease-in-out infinite}
+.pop.hi{bottom:auto;top:20%}
+.pop b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--g500);color:#fff;font-size:14px}
+.pop small{display:block;font-weight:500;color:#6b6b70;font-size:12px}
+.pop .bar{width:90px;height:6px;border-radius:3px;background:#d9dde6;overflow:hidden}
+.pop .bar i{display:block;height:100%;width:0;background:var(--g500);animation:fill 6s ease-in-out infinite}
+@keyframes rise{0%,10%{opacity:0;transform:translate(-50%,14px)}18%,86%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,6px)}}
+@keyframes fill{0%,18%{width:0}60%,100%{width:33%}}
 @keyframes drop{0%,8%{opacity:0;transform:translate(-50%,-14px)}16%,86%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,-6px)}}
+
+/* store map spotlight + full feature grid */
+.more{background:var(--bg2)}
+.spot{display:grid;grid-template-columns:1.1fr .9fr;gap:0;overflow:hidden;border-radius:28px;margin-bottom:24px;
+  background:var(--g800);color:#fff}
+.spot .txt{padding:40px}
+.spot .kicker{color:var(--y)}
+.spot h3{font-size:clamp(26px,3.2vw,36px);font-weight:800;margin:8px 0 14px}
+.spot p{margin:0;color:rgba(255,255,255,.85)}
+.spot ul{margin:18px 0 0;padding:0;list-style:none}
+.spot li{padding-left:22px;position:relative;margin:7px 0}
+.spot li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--y)}
+.spot svg{width:100%;height:100%;min-height:260px;display:block}
+.pulse{transform-origin:250px 170px;animation:pulse 3.5s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.55);opacity:.9}100%{transform:scale(1.25);opacity:0}}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;transition:transform .2s,box-shadow .2s}
+.tile:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(0,0,0,.35)}
+.tile i{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;font-style:normal;font-size:22px;
+  background:rgba(10,132,255,.14);margin-bottom:14px}
+.tile h3{font-size:18px;margin-bottom:6px;letter-spacing:-.01em}
+.tile p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.5}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.spot{grid-template-columns:1fr}.spot .txt{padding:28px}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
 
 /* faq */
 .faq{background:var(--bg2)}
@@ -137,16 +184,16 @@ details[open] summary::after{transform:rotate(45deg)}
 details p{margin:0 0 18px;color:var(--muted)}
 .support-card{max-width:760px;margin:28px auto 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;
   padding:24px 26px;border-radius:20px;background:var(--g800);color:#fff}
-.support-card a.btn{background:var(--y);color:#1b1b00;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:12px}
+.support-card a.btn{background:#fff;color:#0a36c2;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:12px}
 .support-card a.btn.alt{background:rgba(255,255,255,.14);color:#fff}
 .mail-opts{display:flex;flex-wrap:wrap;gap:10px}
 .addr{font-weight:650;user-select:all}
 .copy{font:inherit;font-size:13px;margin-left:6px;padding:3px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer}
 
 /* final cta */
-.final{background:linear-gradient(135deg,#FDDD59,#f8cf2c);color:#1a1a06;text-align:center}
+.final{background:linear-gradient(160deg,#009dff,#0041e5);color:#fff;text-align:center}
 .final h2{font-size:clamp(32px,4.6vw,52px);font-weight:800}
-.final p{margin:14px auto 30px;max-width:30em;font-size:18px;color:#3d3a12}
+.final p{margin:14px auto 30px;max-width:30em;font-size:18px;color:rgba(255,255,255,.88)}
 .final .badge{display:inline-block}
 
 footer{background:var(--g900);color:rgba(255,255,255,.75);font-size:14px;padding:44px 0}
@@ -163,6 +210,8 @@ footer p{margin:12px 0 0;max-width:46em}
   html{scroll-behavior:auto}
   .js .reveal{opacity:1;transform:none;transition:none}
   .notif{animation:none}
+  .pop{animation:none}.pop .bar i{animation:none;width:33%}
+  .pulse{animation:none;opacity:.35}
 }
 </style>
 </head>
@@ -173,6 +222,7 @@ footer p{margin:12px 0 0;max-width:46em}
     <a class="brand" href="./"><img src="img/icon.png" alt="">Shopwise</a>
     <nav aria-label="Main">
       <a href="#features">Features</a>
+      <a href="#more">Everything inside</a>
       <a href="#support">Support</a>
       <a class="keep" href="privacy.html">Privacy</a>
     </nav>
@@ -191,7 +241,7 @@ footer p{margin:12px 0 0;max-width:46em}
         <small>Free download</small>
       </div>
       <ul class="chips">
-        <li>🗞️ Weekly leaflets</li><li>🛒 Self-pricing grocery list</li><li>🔔 Price-drop alerts</li><li>💳 Loyalty cards</li>
+        <li>🗞️ Weekly leaflets</li><li>🛒 Self-pricing grocery list</li><li>🔔 Price-drop alerts</li><li>💳 Loyalty cards</li><li>📍 Store map</li>
       </ul>
     </div>
     <div class="hero-phone">
@@ -202,17 +252,17 @@ footer p{margin:12px 0 0;max-width:46em}
   </div>
 </section>
 
-<section aria-labelledby="how-title">
+<section class="how" aria-labelledby="how-title">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker">How it works</span>
-      <h2 id="how-title">Know what your shop costs before you leave home</h2>
+      <h2 id="how-title">Find the cheapest store before you leave home</h2>
       <p>No more paging through five catalogues to find out who has the cheapest chicken this week.</p>
     </div>
     <div class="steps">
-      <div class="step reveal"><b>1</b><h3>Browse the specials</h3><p>Every major retailer's leaflet, updated weekly, in one feed.</p></div>
-      <div class="step reveal"><b>2</b><h3>Build your list</h3><p>Add what you need. Shopwise matches it to live specials.</p></div>
-      <div class="step reveal"><b>3</b><h3>Shop the cheapest store</h3><p>See what the trip costs and where your list is cheapest.</p></div>
+      <div class="step reveal"><div class="peek"><div class="phone"><img src="img/by-retailer.webp" alt="Leaflets grouped by retailer" loading="lazy" width="600" height="1304"></div></div><b>1</b><h3>Browse the specials</h3><p>Every major retailer's leaflet, updated weekly, in one feed.</p></div>
+      <div class="step reveal"><div class="peek"><div class="phone"><img src="img/grocery.webp" alt="Grocery list with prices" loading="lazy" width="600" height="1304"></div></div><b>2</b><h3>Build your list</h3><p>Add what you need. Shopwise matches it to live specials.</p></div>
+      <div class="step reveal"><div class="peek"><div class="phone"><img src="img/map.webp" alt="Map of stores near you" loading="lazy" width="600" height="1304"></div></div><b>3</b><h3>Head to the nearest store</h3><p>The map shows which stores with your deals are closest.</p></div>
     </div>
   </div>
 </section>
@@ -245,7 +295,8 @@ footer p{margin:12px 0 0;max-width:46em}
       <div>
         <span class="kicker">Grocery list</span>
         <h3>A grocery list that prices itself</h3>
-        <p>Add what you need. Shopwise matches your items against live specials and shows you what the trip costs, which store is cheapest for your list, and what you'd save by splitting it.</p>
+        <p>Add what you need. Shopwise matches your items against live specials and shows you which store is cheapest for your list and what you'd save by splitting it.</p>
+        <ul><li>Shopping mode: a full-screen checklist that keeps the screen on in store</li><li>Past lists and a savings dashboard show what you've saved</li></ul>
       </div>
     </div>
 
@@ -261,6 +312,7 @@ footer p{margin:12px 0 0;max-width:46em}
         <span class="kicker">Price-drop alerts</span>
         <h3>Know when the price drops</h3>
         <p>Watch any product and get a notification the moment it goes on special, so you buy the things you always buy at the bottom of their price cycle, not the top.</p>
+        <ul><li>Price history chart on each deal</li><li>Keyword watchlist: get told when a matching deal appears</li><li>Like deals to keep them in one place</li></ul>
       </div>
     </div>
 
@@ -274,6 +326,87 @@ footer p{margin:12px 0 0;max-width:46em}
       </div>
     </div>
 
+    <div class="feature reveal">
+      <div class="shot">
+        <div class="phone sm"><img src="img/search.webp" alt="Deal search results for milk" loading="lazy" width="600" height="1304"></div>
+        <div class="pop" aria-hidden="true"><b>🔎</b><div>"milk"<small>143 deals across every store</small></div></div>
+      </div>
+      <div>
+        <span class="kicker">Search</span>
+        <h3>Search every store at once</h3>
+        <p>Type what you need and see every matching special, from every retailer, in one list.</p>
+        <ul><li>Filter by store, category and discount</li><li>Sort by newest or biggest saving</li><li>Find a product inside the leaflets and jump to its page</li></ul>
+      </div>
+    </div>
+
+    <div class="feature reveal">
+      <div class="shot">
+        <div class="phone sm"><img src="img/map.webp" alt="Map of stores near you with a search radius" loading="lazy" width="600" height="1304"></div>
+        <div class="pop" aria-hidden="true"><b>📍</b><div>Nearest store 270 m<small>Tap for directions</small></div></div>
+      </div>
+      <div>
+        <span class="kicker">Store map</span>
+        <h3>Find the nearest store with the deal</h3>
+        <p>See a retailer's branches on a map, with other leaflet stores nearby, measured from where you are or from any place you search.</p>
+        <ul><li>Set your own search radius</li><li>Distance to each store, at a glance</li><li>One tap for directions or to open that store's leaflet</li></ul>
+      </div>
+    </div>
+
+    <div class="feature reveal">
+      <div class="shot">
+        <div class="phone sm"><img src="img/shopping-mode.webp" alt="Shopping mode checklist" loading="lazy" width="600" height="1304"></div>
+        <div class="pop" aria-hidden="true"><div>In trolley<small>2 of 6 items</small></div><span class="bar"><i></i></span></div>
+      </div>
+      <div>
+        <span class="kicker">Shopping mode</span>
+        <h3>Tick it off as you walk the aisles</h3>
+        <p>A full-screen checklist built for the store: big tap targets, a screen that stays on, and a running count of what's left.</p>
+        <ul><li>Items move to "In trolley" as you tick them</li><li>Save the finished list and see it under past lists</li></ul>
+      </div>
+    </div>
+
+    <div class="feature reveal">
+      <div class="shot">
+        <div class="phone sm"><img src="img/wallet-pass.webp" alt="Customise an Apple Wallet pass for a loyalty card" loading="lazy" width="600" height="1304"></div>
+        <div class="pop hi" aria-hidden="true"><b>✓</b><div>Added to Apple Wallet<small>Double-click to show at the till</small></div></div>
+      </div>
+      <div>
+        <span class="kicker">Apple Wallet</span>
+        <h3>Your cards in Apple Wallet</h3>
+        <p>Turn any loyalty card into a Wallet pass and pick its colour, pattern and text, so it's there even when the app is closed.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="more" class="more" aria-labelledby="more-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Everything inside</span>
+      <h2 id="more-title">One app for the whole shop</h2>
+      <p>From finding the special to walking out of the store, it's all here.</p>
+    </div>
+
+    <div class="grid">
+      <div class="tile reveal"><i>🗞️</i><h3>Weekly leaflets</h3><p>Every major retailer's catalogue, page by page, refreshed as new ones are published.</p></div>
+      <div class="tile reveal"><i>👆</i><h3>Tap-to-price pages</h3><p>Tap a product on a leaflet page to see its price and add it to your list.</p></div>
+      <div class="tile reveal"><i>🔥</i><h3>Deals feed</h3><p>Thousands of promotions with the biggest savings first. Search, sort and filter by store and category.</p></div>
+      <div class="tile reveal"><i>📈</i><h3>Price history</h3><p>A chart on each deal shows whether today's price is really lower than usual.</p></div>
+      <div class="tile reveal"><i>🛒</i><h3>Self-pricing grocery list</h3><p>Your list matched to live specials: the cheapest store, and what splitting the shop saves.</p></div>
+      <div class="tile reveal"><i>✅</i><h3>Shopping mode</h3><p>A full-screen in-store checklist with big tap targets and a screen that stays on.</p></div>
+      <div class="tile reveal"><i>📝</i><h3>Scan a written list</h3><p>Photograph a printed or handwritten list to add its items in one go.</p></div>
+      <div class="tile reveal"><i>💰</i><h3>Savings dashboard</h3><p>Past lists and running totals show how much you've saved and where you shop most.</p></div>
+      <div class="tile reveal"><i>🔔</i><h3>Price-drop alerts</h3><p>A notification when something you watch goes on special.</p></div>
+      <div class="tile reveal"><i>🔎</i><h3>Keyword watchlist</h3><p>Add a word like "nappies" and hear about the next matching deal.</p></div>
+      <div class="tile reveal"><i>❤️</i><h3>Liked deals &amp; saved leaflets</h3><p>Keep the deals and leaflets you want to come back to.</p></div>
+      <div class="tile reveal"><i>💳</i><h3>Loyalty cards</h3><p>Scan each card's barcode once, then show it at the till from your phone.</p></div>
+      <div class="tile reveal"><i>👛</i><h3>Apple Wallet passes</h3><p>Add a loyalty card to Apple Wallet, in your choice of colours.</p></div>
+      <div class="tile reveal"><i>📱</i><h3>Home screen widgets</h3><p>Today's best deals, your grocery list and a loyalty card, without opening the app.</p></div>
+      <div class="tile reveal"><i>📍</i><h3>Store map</h3><p>Nearby branches, distances and directions, inside a radius you choose.</p></div>
+      <div class="tile reveal"><i>🔗</i><h3>Share from your browser</h3><p>Send a product page from Safari or Chrome straight to Shopwise.</p></div>
+      <div class="tile reveal"><i>☁️</i><h3>Synced to your account</h3><p>Sign in and your lists, saved leaflets and cards follow you across iPhone and iPad.</p></div>
+    </div>
   </div>
 </section>
 
